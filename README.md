@@ -1,6 +1,8 @@
-# Boss AI — FSM Simulator ( With Deployed Link )
+# ⚔️ Boss AI: FSM Simulator
 
-Interactive web app for the paper:
+🔗 **Live app:** https://muxwy5mnt26qpxdasm4o4j.streamlit.app/
+
+A small Streamlit app that goes with our paper, so you can fight the boss and watch its state machine react:
 
 > **"Graph-Based Discrete Modeling of an Adaptive Game Boss"**  
 > Youssef Mohamed Abdelatif & Anas Abduallah Mostafa  
@@ -18,5 +20,3 @@ Interactive web app for the paper:
 - Complexity analysis (Section 8.1)
 - State path visualization
 
-
-Deployed APP : https://muxwy5mnt26qpxdasm4o4j.streamlit.app/
