@@ -20,3 +20,9 @@ A small Streamlit app that goes with our paper, so you can fight the boss and wa
 - Complexity analysis (Section 8.1)
 - State path visualization
 
+## 🚀 Run it locally
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
